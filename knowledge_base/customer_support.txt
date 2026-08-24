@@ -1,0 +1,58 @@
+CUSTOMER SUPPORT KNOWLEDGE BASE
+
+PASSWORD RESET
+
+Customers can reset their password by clicking the "Forgot Password" link on the login page.
+
+After entering their registered email address, customers will receive a password reset link.
+
+The password reset link expires after 30 minutes.
+
+If the customer does not receive the email, they should check their spam or junk folder.
+
+--------------------------------------------------
+
+REFUND POLICY
+
+Customers can request a refund within 30 days of purchase.
+
+Refund requests can be submitted through the customer support portal.
+
+After approval, refunds are processed within 5 to 7 business days.
+
+Digital products that have already been fully downloaded may not be eligible for a refund.
+
+--------------------------------------------------
+
+ACCOUNT CANCELLATION
+
+Customers can cancel their subscription from the Account Settings page.
+
+Navigate to:
+
+Account Settings → Subscription → Cancel Subscription
+
+The subscription will remain active until the end of the current billing period.
+
+Customers will not be charged for the next billing cycle after cancellation.
+
+--------------------------------------------------
+
+TECHNICAL SUPPORT
+
+If the application is not loading, customers should first:
+
+1. Refresh the browser.
+2. Clear browser cache and cookies.
+3. Try using another browser.
+4. Check their internet connection.
+
+If the issue continues, customers should contact technical support.
+
+--------------------------------------------------
+
+CONTACT SUPPORT
+
+Customers can contact the support team by submitting a request through the customer support portal.
+
+Support requests are typically reviewed within 24 business hours.
